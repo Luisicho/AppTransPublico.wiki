@@ -25,3 +25,8 @@ Se necesita realizar una instalación base de Mysql no voy a ondear mucho dentro
 Dentro de la pantalla de configuración de Mysql es importante agregar un nuevo usuario además del usuario _root_ para el uso de la plataforma, este usuario se encuentra dentro del archivo .env del código.
 
 ![Crear Usuario](https://imgur.com/1q2Ve7D.png)
+
+## Configuración My.init
+Para continuar es necesario configurar el archivo _my.init_ de mysql en windows, este archivo es escencial para la configuracion, se encuentra en la ruta `C:\ProgramData\MySQL\MySQL Server X.X`
+
+![My.init](https://imgur.com/0YiNrMj.png)
