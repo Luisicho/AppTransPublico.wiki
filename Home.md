@@ -15,8 +15,10 @@ Los programas que utiliza la app de Transporte Publico, así como el sistema ope
 
 ## Antes de comenzar
 El archivo .env, la base de datos y todas las claves de acceso son proporcionadas en la Secretaria de Movilidad y no se compartirán en este documento, únicamente es un manual para la instalación en la Nube Nayarit o en cualquier máquina virtual o servidor.
-![Instalacion Tipica](https://imgur.com/H9vwwkF)
+
 # Instalación de Mysql
 ## Instalación base
 Se necesita realizar una instalación base de Mysql no voy a ondear mucho dentro de la instalación, más que la configuración del usuario base y de la base de datos de mysql
-## Configuracion de usuario
+
+![Imgur](https://imgur.com/H9vwwkF.png)
+## Configuración de usuario
