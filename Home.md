@@ -45,6 +45,9 @@ collation-server=utf8_unicode_ci
 character-set-server=utf8
 ```
 
+## Carga de Base de Datos
+En Mysql el respaldo de una base de datos es generada dentro de un archivo .sql este archivo contiene los registros, tablas y todo lo esencial para crear una base de datos, estos archivos de respaldo se encuentran en la Secretaria de Movilidad, aquí únicamente se hace mención de esto para tenerlo en cuenta durante la instalación.
+
 # Instalación PHP
 Para la instalación de PHP es fundamental una configuración dentro del código PHP que permite utilizar php para web, su instalación es básica solamente se extrae la carpeta PHP a la raíz de Windows y listo.
 
@@ -91,3 +94,5 @@ extension=php_wincache.dll
 extension=php_pdo_sqlsrv.dll
 extension=php_sqlsrv.dll
 ```
+
+# Instalación IIS y Componentes
