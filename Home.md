@@ -54,3 +54,40 @@ Para la instalación de PHP es fundamental una configuración dentro del código
 Dentro de la carpeta que acabamos de extraer donde se encuentran todos los archivos de PHP necesitaremos crear el archivo `php.ini` este es el archivo de configuración de PHP normalmente renombraremos el archivo ya existente `php.ini-development` a `php.ini` el cual abriremos para configurar.
 
 ![php.ini](https://imgur.com/MlUNwsU.png)
+
+En la última línea de código de este archivo agregaremos los siguiente para la configuración de Webapi
+
+```XML
+[WebPIChanges]
+error_log=C:\Windows\temp\PHP_errors.log
+upload_tmp_dir=C:\Windows\temp
+session.save_path=C:\Windows\temp
+cgi.force_redirect=0
+cgi.fix_pathinfo=1
+fastcgi.impersonate=1
+fastcgi.logging=0
+max_execution_time=300
+date.timezone=America/Tegucigalpa
+extension_dir="{Ruta a tu PHP\ext\}"
+
+[ExtensionList]
+extension=php_mysql.dll
+extension=php_mysqli.dll
+extension=php_mbstring.dll
+extension=php_gd2.dll
+extension=php_gettext.dll
+extension=php_curl.dll
+extension=php_exif.dll
+extension=php_xmlrpc.dll
+extension=php_openssl.dll
+extension=php_soap.dll
+extension=php_pdo_mysql.dll
+extension=php_pdo_sqlite.dll
+extension=php_imap.dll
+extension=php_tidy.dll
+
+[PHP_WINCACHE]
+extension=php_wincache.dll
+extension=php_pdo_sqlsrv.dll
+extension=php_sqlsrv.dll
+```
