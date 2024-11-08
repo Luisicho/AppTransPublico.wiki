@@ -1,5 +1,6 @@
 # Primeros Pasos
 Aquí estará el tutorial de instalación de la app utilizada para Transporte Publico del Estado de Nayarit
+
 ## Programas necesarios
 Los programas que utiliza la app de Transporte Publico, así como el sistema operativo son los siguientes:
 * [Windows Server](https://soporte.revolutionsoft.net/index.php/descargar-iso-windows-server/) 2019 Mayor o Menor
@@ -11,3 +12,11 @@ Los programas que utiliza la app de Transporte Publico, así como el sistema ope
 * [PHP](https://windows.php.net/downloads/releases/) 8.3.13 o Menor
 * [Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) Windows 64
 * [Visual Studio Code](https://code.visualstudio.com/) o algún lector de texto
+
+## Antes de comenzar
+El archivo .env, la base de datos y todas las claves de acceso son proporcionadas en la Secretaria de Movilidad y no se compartirán en este documento, únicamente es un manual para la instalación en la Nube Nayarit o en cualquier máquina virtual o servidor.
+![Instalacion Tipica](https://imgur.com/gallery/tipica-instalacion-JSXgWzg)
+# Instalación de Mysql
+## Instalación base
+Se necesita realizar una instalación base de Mysql no voy a ondear mucho dentro de la instalación, más que la configuración del usuario base y de la base de datos de mysql
+## Configuracion de usuario
