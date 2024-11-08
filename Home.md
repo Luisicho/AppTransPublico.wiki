@@ -22,3 +22,6 @@ Se necesita realizar una instalación base de Mysql no voy a ondear mucho dentro
 
 ![Imgur](https://imgur.com/H9vwwkF.png)
 ## Configuración de usuario
+Dentro de la pantalla de configuración de Mysql es importante agregar un nuevo usuario además del usuario _root_ para el uso de la plataforma, este usuario se encuentra dentro del archivo .env del código.
+
+[Crear Usuario](https://imgur.com/1q2Ve7D.png)
