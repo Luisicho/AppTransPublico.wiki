@@ -27,6 +27,20 @@ Dentro de la pantalla de configuración de Mysql es importante agregar un nuevo 
 ![Crear Usuario](https://imgur.com/1q2Ve7D.png)
 
 ## Configuración My.init
-Para continuar es necesario configurar el archivo _my.init_ de mysql en windows, este archivo es escencial para la configuracion, se encuentra en la ruta `C:\ProgramData\MySQL\MySQL Server X.X`
+Para continuar es necesario configurar el archivo _my.init_ de mysql en Windows, este archivo es esencial para la configuración, se encuentra en la ruta `C:\ProgramData\MySQL\MySQL Server X.X`
 
 ![My.init](https://imgur.com/0YiNrMj.png)
+
+Al abrir el archivo es necesario colocar las siguientes líneas de código en su lugar especifico para el correcto funcionamiento de la base de datos.
+
+```XML
+[client]
+default-character-set= utf8
+
+[mysql]
+default-character-set= utf8
+
+[mysqld]
+collation-server=utf8_unicode_ci
+character-set-server=utf8
+```
