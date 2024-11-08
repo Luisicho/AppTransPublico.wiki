@@ -44,3 +44,13 @@ default-character-set= utf8
 collation-server=utf8_unicode_ci
 character-set-server=utf8
 ```
+
+# Instalación PHP
+Para la instalación de PHP es fundamental una configuración dentro del código PHP que permite utilizar php para web, su instalación es básica solamente se extrae la carpeta PHP a la raíz de Windows y listo.
+
+![PHP Install](https://imgur.com/uPM7TI2.png)
+
+## Configuración php.ini
+Dentro de la carpeta que acabamos de extraer donde se encuentran todos los archivos de PHP necesitaremos crear el archivo `php.ini` este es el archivo de configuración de PHP normalmente renombraremos el archivo ya existente `php.ini-development` a `php.ini` el cual abriremos para configurar.
+
+![php.ini](https://imgur.com/MlUNwsU.png)
