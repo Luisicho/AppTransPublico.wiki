@@ -101,3 +101,7 @@ La instalación de IIS es protocolaria, sin embargo, es necesario instalar los s
 ![IIS INSTALL](https://imgur.com/CgyQOwt.png)
 ![IIS INSTALL 2](https://imgur.com/PMBWDLV.png)
 ![IIS INSTALL 3](https://imgur.com/bbfry79.png)
+
+También es importante contar con la característica `SMB 1.0` activada.
+
+![smb 1.0](https://imgur.com/KKECt9B.png)
