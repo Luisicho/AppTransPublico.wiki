@@ -96,3 +96,8 @@ extension=php_sqlsrv.dll
 ```
 
 # Instalación IIS y Componentes
+La instalación de IIS es protocolaria, sin embargo, es necesario instalar los siguientes componentes para que exista una funcionalidad en el sistema, estos componentes son los siguientes.
+
+![IIS INSTALL](https://imgur.com/CgyQOwt.png)
+![IIS INSTALL 2](https://imgur.com/PMBWDLV.png)
+![IIS INSTALL 3](https://imgur.com/bbfry79.png)
