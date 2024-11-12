@@ -105,3 +105,8 @@ La instalación de IIS es protocolaria, sin embargo, es necesario instalar los s
 También es importante contar con la característica `SMB 1.0` activada.
 
 ![smb 1.0](https://imgur.com/KKECt9B.png)
+
+## Configuración IIS
+Para configurar una página nueva que sea utilizable en IIS primero se necesita crear una página nueva.
+
+![IIS IMAG](https://imgur.com/plMuun6.png)
