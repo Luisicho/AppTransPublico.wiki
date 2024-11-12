@@ -110,3 +110,17 @@ También es importante contar con la característica `SMB 1.0` activada.
 Para configurar una página nueva que sea utilizable en IIS primero se necesita crear una página nueva.
 
 ![IIS IMAG](https://imgur.com/plMuun6.png)
+
+## URL Rewrite
+Al crear esta página nueva es importante instalar la característica `URL Rewrite` dicha es fácil de instalar, simplemente seguimos el cuadro de instalación.
+
+![Rewrite](https://imgur.com/yLVyMBc.png)
+
+## Configuración Handler Mappings
+Para poder utilizar `PHP` dentro de las paginas web se necesita configurar los servicios de _Handler Mappings_ estos pueden ser configurados vía comando o con el asistente de IIS.
+
+### Via comando
+El comando de configuración para los _Handler Mappings_ es el siguiente `cd %windir%\system32\inetsrv` despues ejecutamos el comando `appcmd set config /section:system.webServer/handlers /+[name='PHP_via_FastCGI',path='*.php',verb='*',modules='FastCgiModule',scriptProcessor='c:{php_folder}php-cgi.exe',resourceType='Unspecified']` donde `scriptProcessor` debe ser modificado para contener la ruta a nuestro ejecutable `php-cgi.exe` de la versión de PHP instalada en la PC con anterioridad.
+
+![Handler](https://imgur.com/OwBlKs8.png)
+
