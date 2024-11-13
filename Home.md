@@ -138,4 +138,6 @@ La forma de crear un _Handler Mappings_ es sencilla y solamente requiere de segu
 ![FastCGI](https://imgur.com/5x4TXa2.png)
 
 # Conclusión
-El sistema de transporte público es un sistema encargado de mantener, gestionar y utilizar altas, bajas, concesiones y todos los tramites que se realizan en el departamento de transporte público de la [Secretaria de Movilidad](https://semovi.nayarit.gob.mx/), mucho de este sistema era viejo y se montó a los servidores AWS de la secretaria, la configuración de AWS, creación de EC2 y RDS se presentó e informo solamente a los directivos del departamento de informática a fin de salvaguardar la integridad y mantener los protocolos de seguridad necesarios.  
+El sistema de transporte público es un sistema encargado de mantener, gestionar y utilizar altas, bajas, concesiones y todos los tramites que se realizan en el departamento de transporte público de la [Secretaria de Movilidad](https://semovi.nayarit.gob.mx/), mucho de este sistema era viejo y se montó a los servidores AWS de la secretaria, la configuración de AWS, creación de EC2 y RDS se presentó e informo solamente a los directivos del departamento de informática a fin de salvaguardar la integridad y mantener los protocolos de seguridad necesarios.
+
+![Transporte Publico](https://imgur.com/T8l2tl0.png)
