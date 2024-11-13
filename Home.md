@@ -21,6 +21,12 @@ El archivo .env, la base de datos y todas las claves de acceso son proporcionada
 Se necesita realizar una instalación base de Mysql no voy a ondear mucho dentro de la instalación, más que la configuración del usuario base y de la base de datos de mysql
 
 ![Imgur](https://imgur.com/H9vwwkF.png)
+
+## Características
+Algunas características necesarias para el buen funcionamiento de este sistema son las siguientes.
+
+![MYSQL](https://imgur.com/7y6x96q.png)
+
 ## Configuración de usuario
 Dentro de la pantalla de configuración de Mysql es importante agregar un nuevo usuario además del usuario _root_ para el uso de la plataforma, este usuario se encuentra dentro del archivo .env del código.
 
