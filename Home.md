@@ -117,10 +117,16 @@ Al crear esta página nueva es importante instalar la característica `URL Rewri
 ![Rewrite](https://imgur.com/yLVyMBc.png)
 
 ## Configuración Handler Mappings
-Para poder utilizar `PHP` dentro de las paginas web se necesita configurar los servicios de _Handler Mappings_ estos pueden ser configurados vía comando o con el asistente de IIS.
+Para poder utilizar `PHP` dentro de las páginas web se necesita configurar los servicios de _Handler Mappings_ estos pueden ser configurados vía comando o con el asistente de IIS.
 
 ### Via comando
-El comando de configuración para los _Handler Mappings_ es el siguiente `cd %windir%\system32\inetsrv` despues ejecutamos el comando `appcmd set config /section:system.webServer/handlers /+[name='PHP_via_FastCGI',path='*.php',verb='*',modules='FastCgiModule',scriptProcessor='c:{php_folder}php-cgi.exe',resourceType='Unspecified']` donde `scriptProcessor` debe ser modificado para contener la ruta a nuestro ejecutable `php-cgi.exe` de la versión de PHP instalada en la PC con anterioridad.
+El comando de configuración para los _Handler Mappings_ es el siguiente `cd %windir%\system32\inetsrv` después ejecutamos el comando `appcmd set config /section:system.webServer/handlers /+[name='PHP_via_FastCGI',path='*.php',verb='*',modules='FastCgiModule',scriptProcessor='c:{php_folder}php-cgi.exe',resourceType='Unspecified']` donde `scriptProcessor` debe ser modificado para contener la ruta a nuestro ejecutable `php-cgi.exe` de la versión de PHP instalada en la PC con anterioridad.
 
 ![Handler](https://imgur.com/OwBlKs8.png)
 
+### Via asistente
+La forma de crear un _Handler Mappings_ es sencilla y solamente requiere de seguir los siguientes pasos:
+* click en `Add Module Mapping...`
+* Completar las casillas de la siguiente forma
+
+![FastCGI](https://imgur.com/5x4TXa2.png)
